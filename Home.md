@@ -4,4 +4,4 @@ This mod contains a large number of things that may or may not be related in any
 
 ## List of "coherent" sections
 
-[Wizardry](url)
+[Wizardry](https://github.com/PlatypusBacon/MAD-in-Minecraft/wiki/Wizardry-Home-Page)
